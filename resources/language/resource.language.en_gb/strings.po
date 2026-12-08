@@ -1,0 +1,137 @@
+# Kodi Media Center language file
+# Addon Name: DualSub
+# Addon id: service.dualsub
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en_GB\n"
+
+msgctxt "#30001"
+msgid "Languages"
+msgstr ""
+
+msgctxt "#30002"
+msgid "Appearance & Position"
+msgstr ""
+
+msgctxt "#30010"
+msgid "Auto-activate when video starts"
+msgstr ""
+
+msgctxt "#30011"
+msgid "Bottom Subtitle Language"
+msgstr ""
+
+msgctxt "#30012"
+msgid "Custom Bottom Language Code (ISO 639, e.g. he, vi, ka)"
+msgstr ""
+
+msgctxt "#30013"
+msgid "Top Subtitle Language"
+msgstr ""
+
+msgctxt "#30014"
+msgid "Custom Top Language Code (ISO 639, e.g. he, vi, ka)"
+msgstr ""
+
+msgctxt "#30020"
+msgid "Layout Mode"
+msgstr ""
+
+msgctxt "#30021"
+msgid "Place Subtitles in Black Bars (Letterbox)"
+msgstr ""
+
+msgctxt "#30022"
+msgid "Bottom Vertical Margin"
+msgstr ""
+
+msgctxt "#30023"
+msgid "Top Vertical Margin"
+msgstr ""
+
+msgctxt "#30024"
+msgid "Bottom Font Size"
+msgstr ""
+
+msgctxt "#30025"
+msgid "Top Font Size"
+msgstr ""
+
+msgctxt "#30026"
+msgid "Bottom Subtitle Color"
+msgstr ""
+
+msgctxt "#30027"
+msgid "Top Subtitle Color"
+msgstr ""
+
+msgctxt "#30028"
+msgid "Top Subtitle Time Offset (ms)"
+msgstr ""
+
+msgctxt "#30100"
+msgid "Top + Bottom (Split)"
+msgstr ""
+
+msgctxt "#30101"
+msgid "Both at Bottom (Stacked)"
+msgstr ""
+
+msgctxt "#30200"
+msgid "White"
+msgstr ""
+
+msgctxt "#30201"
+msgid "Yellow"
+msgstr ""
+
+msgctxt "#30202"
+msgid "Light Blue"
+msgstr ""
+
+msgctxt "#30203"
+msgid "Light Green"
+msgstr ""
+
+msgctxt "#30204"
+msgid "Orange"
+msgstr ""
+
+msgctxt "#30205"
+msgid "Pink"
+msgstr ""
+
+msgctxt "#30206"
+msgid "Light Gray"
+msgstr ""
+
+msgctxt "#30300"
+msgid "Active"
+msgstr ""
+
+msgctxt "#30301"
+msgid "External"
+msgstr ""
+
+msgctxt "#30302"
+msgid "Embedded"
+msgstr ""
+
+msgctxt "#30303"
+msgid "Reading embedded MKV subtitles..."
+msgstr ""
+
+msgctxt "#30304"
+msgid "Reading embedded MP4/TTXT subtitles..."
+msgstr ""
+
+msgctxt "#30305"
+msgid "Missing subtitle for dual mode: {0}"
+msgstr ""
+
+msgctxt "#30306"
+msgid "Bottom and Top languages must be different."
+msgstr ""

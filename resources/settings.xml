@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<settings>
+    <category label="30001">
+        <setting id="auto_enable" type="bool" label="30010" default="true"/>
+        <setting id="lang_bottom" type="enum" label="30011" values="English (en)|Türkçe (tr)|Русский (ru)|Deutsch (de)|Français (fr)|Español (es)|Italiano (it)|Português (pt)|العربية (ar)|Polski (pl)|Nederlands (nl)|Українська (uk)|Azərbaycanca (az)|فارسی (fa)|Ελληνικά (el)|Română (ro)|Čeština (cs)|Magyar (hu)|Svenska (sv)|Norsk (no)|Dansk (da)|Suomi (fi)|Srpski (sr)|Български (bg)|日本語 (ja)|한국어 (ko)|中文 (zh)|हिन्दी (hi)|Bahasa Indonesia (id)|Custom (ISO)" default="1"/>
+        <setting id="lang_bottom_custom" type="text" label="30012" default="" enable="eq(-1,29)"/>
+        <setting id="lang_top" type="enum" label="30013" values="English (en)|Türkçe (tr)|Русский (ru)|Deutsch (de)|Français (fr)|Español (es)|Italiano (it)|Português (pt)|العربية (ar)|Polski (pl)|Nederlands (nl)|Українська (uk)|Azərbaycanca (az)|فارسی (fa)|Ελληνικά (el)|Română (ro)|Čeština (cs)|Magyar (hu)|Svenska (sv)|Norsk (no)|Dansk (da)|Suomi (fi)|Srpski (sr)|Български (bg)|日本語 (ja)|한국어 (ko)|中文 (zh)|हिन्दी (hi)|Bahasa Indonesia (id)|Custom (ISO)" default="2"/>
+        <setting id="lang_top_custom" type="text" label="30014" default="" enable="eq(-1,29)"/>
+    </category>
+    <category label="30002">
+        <setting id="layout_mode" type="enum" label="30020" lvalues="30100|30101" default="0"/>
+        <setting id="black_bar_mode" type="bool" label="30021" default="true"/>
+        <setting id="bot_margin_v" type="slider" label="30022" default="18" range="0,2,240" option="int"/>
+        <setting id="top_margin_v" type="slider" label="30023" default="18" range="0,2,240" option="int"/>
+        <setting id="bot_size" type="slider" label="30024" default="34" range="14,2,72" option="int"/>
+        <setting id="top_size" type="slider" label="30025" default="30" range="14,2,72" option="int"/>
+        <setting id="bot_color" type="enum" label="30026" lvalues="30200|30201|30202|30203|30204|30205|30206" default="0"/>
+        <setting id="top_color" type="enum" label="30027" lvalues="30200|30201|30202|30203|30204|30205|30206" default="1"/>
+        <setting id="secondary_offset_ms" type="slider" label="30028" default="0" range="-5000,100,5000" option="int"/>
+    </category>
+</settings>

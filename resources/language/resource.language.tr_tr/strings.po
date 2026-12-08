@@ -1,0 +1,137 @@
+# Kodi Media Center language file
+# Addon Name: DualSub
+# Addon id: service.dualsub
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: tr_TR\n"
+
+msgctxt "#30001"
+msgid "Languages"
+msgstr "Diller"
+
+msgctxt "#30002"
+msgid "Appearance & Position"
+msgstr "Görünüm ve Konum"
+
+msgctxt "#30010"
+msgid "Auto-activate when video starts"
+msgstr "Video Başlayınca Otomatik Aktifleştir"
+
+msgctxt "#30011"
+msgid "Bottom Subtitle Language"
+msgstr "Alt Altyazı Dili"
+
+msgctxt "#30012"
+msgid "Custom Bottom Language Code (ISO 639, e.g. he, vi, ka)"
+msgstr "Özel Alt Dil Kodu (ISO 639, örn: he, vi, ka)"
+
+msgctxt "#30013"
+msgid "Top Subtitle Language"
+msgstr "Üst Altyazı Dili"
+
+msgctxt "#30014"
+msgid "Custom Top Language Code (ISO 639, e.g. he, vi, ka)"
+msgstr "Özel Üst Dil Kodu (ISO 639, örn: he, vi, ka)"
+
+msgctxt "#30020"
+msgid "Layout Mode"
+msgstr "Altyazı Yerleşim Modu"
+
+msgctxt "#30021"
+msgid "Place Subtitles in Black Bars (Letterbox)"
+msgstr "Altyazıları Siyah Banda Al (Letterbox)"
+
+msgctxt "#30022"
+msgid "Bottom Vertical Margin"
+msgstr "Alt Dikey Boşluk (Kenar Mesafesi)"
+
+msgctxt "#30023"
+msgid "Top Vertical Margin"
+msgstr "Üst Dikey Boşluk (Kenar Mesafesi)"
+
+msgctxt "#30024"
+msgid "Bottom Font Size"
+msgstr "Alt Altyazı Yazı Boyutu"
+
+msgctxt "#30025"
+msgid "Top Font Size"
+msgstr "Üst Altyazı Yazı Boyutu"
+
+msgctxt "#30026"
+msgid "Bottom Subtitle Color"
+msgstr "Alt Altyazı Rengi"
+
+msgctxt "#30027"
+msgid "Top Subtitle Color"
+msgstr "Üst Altyazı Rengi"
+
+msgctxt "#30028"
+msgid "Top Subtitle Time Offset (ms)"
+msgstr "Üst Altyazı Zaman Kaydırma (ms)"
+
+msgctxt "#30100"
+msgid "Top + Bottom (Split)"
+msgstr "En Alt + En Üst"
+
+msgctxt "#30101"
+msgid "Both at Bottom (Stacked)"
+msgstr "İkisi de Altta (Alt Alta)"
+
+msgctxt "#30200"
+msgid "White"
+msgstr "Beyaz"
+
+msgctxt "#30201"
+msgid "Yellow"
+msgstr "Sarı"
+
+msgctxt "#30202"
+msgid "Light Blue"
+msgstr "Açık Mavi"
+
+msgctxt "#30203"
+msgid "Light Green"
+msgstr "Açık Yeşil"
+
+msgctxt "#30204"
+msgid "Orange"
+msgstr "Turuncu"
+
+msgctxt "#30205"
+msgid "Pink"
+msgstr "Pembe"
+
+msgctxt "#30206"
+msgid "Light Gray"
+msgstr "Açık Gri"
+
+msgctxt "#30300"
+msgid "Active"
+msgstr "Aktif"
+
+msgctxt "#30301"
+msgid "External"
+msgstr "Harici"
+
+msgctxt "#30302"
+msgid "Embedded"
+msgstr "Gömülü"
+
+msgctxt "#30303"
+msgid "Reading embedded MKV subtitles..."
+msgstr "Gömülü MKV altyazıları okunuyor..."
+
+msgctxt "#30304"
+msgid "Reading embedded MP4/TTXT subtitles..."
+msgstr "Gömülü MP4/TTXT altyazıları okunuyor..."
+
+msgctxt "#30305"
+msgid "Missing subtitle for dual mode: {0}"
+msgstr "Çift altyazı için eksik dil: {0}"
+
+msgctxt "#30306"
+msgid "Bottom and Top languages must be different."
+msgstr "Alt ve Üst altyazı dilleri farklı olmalıdır."
